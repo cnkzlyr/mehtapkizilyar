@@ -1,0 +1,36 @@
+<!--{"title": "Ekran Süresi Rehberi", "nav": "araclar", "h1": "Çocuklarda Ekran Süresi Rehberi", "lead": "Çocuğunuzun ekran kullanımını DSÖ ve AAP önerileriyle karşılaştırın.", "crumb": "Ekran Süresi", "parent": ["araclar.html", "Araçlar"], "js": ["araclar.js"], "desc": "0–6 yaş çocuklar için önerilen ekran süresi: çocuğunuzun günlük ekran kullanımını karşılaştırın ve kademeli azaltma planı alın."}-->
+<section class="section">
+  <div class="container article-layout">
+    <div>
+      <form class="tool" id="ekranForm">
+        <div class="form-grid">
+          <div><label for="eDogum">Doğum tarihi</label><input type="date" id="eDogum"></div>
+          <div><label>veya çocuğunuzun yaşı</label><div class="form-grid" style="gap:10px"><input type="number" id="eYil" min="0" max="12" placeholder="Yıl"><input type="number" id="eAy" min="0" max="11" placeholder="Ay"></div></div>
+          <div><label for="eSaat">Günlük ekran süresi – saat</label><input type="number" id="eSaat" min="0" max="16" placeholder="0"></div>
+          <div><label for="eDakika">dakika</label><input type="number" id="eDakika" min="0" max="59" step="5" placeholder="30"></div>
+          <div class="full"><label>Hangileri sizin için geçerli?</label>
+            <div class="choices">
+              <label class="choice"><input type="checkbox" name="durum" value="yemek"> Yemekte ekran açık</label>
+              <label class="choice"><input type="checkbox" name="durum" value="yatma"> Yatmadan önceki saatte ekran var</label>
+              <label class="choice"><input type="checkbox" name="durum" value="yalniz"> Çoğunlukla tek başına izliyor</label>
+              <label class="choice"><input type="checkbox" name="durum" value="kriz"> Kapatırken kriz çıkıyor</label>
+              <label class="choice"><input type="checkbox" name="durum" value="arka"> Televizyon arka planda açık</label>
+            </div></div>
+          <div class="full"><button class="btn btn-coral" type="submit"><i class="fa-solid fa-scale-balanced"></i> Karşılaştır</button></div>
+        </div>
+        <div class="tool-result" id="ekranSonuc" aria-live="polite"></div>
+      </form>
+      <div class="prose" style="margin-top:34px">
+        <h2>Önerilenler özet</h2>
+        <table><tr><th>Yaş</th><th>Öneri</th></tr>
+        <tr><td>18 ay altı</td><td>Görüntülü aile görüşmeleri dışında ekran önerilmez.</td></tr>
+        <tr><td>18–24 ay</td><td>Ekran başlanacaksa kaliteli içerik, yetişkinle birlikte.</td></tr>
+        <tr><td>2–5 yaş</td><td>Günde en fazla 1 saat, kaliteli içerik; azı daha iyi.</td></tr>
+        <tr><td>6 yaş ve üzeri</td><td>Tutarlı sınırlar; uyku, hareket ve aile zamanının yerini almamalı.</td></tr></table>
+        <p class="small muted">Kaynak: Dünya Sağlık Örgütü, 5 yaş altı çocuklarda fiziksel aktivite, hareketsiz davranış ve uyku rehberi (2019); Amerikan Pediatri Akademisi (AAP), “Media and Young Minds” (2016).</p>
+        <p>Ayrıntılı bilgi: <a href="yazi-ekran-suresi.html">Ekranı azaltırken kriz yaşamamak</a></p>
+      </div>
+    </div>
+    <aside class="sidebar"><div class="side-box"><h4>Aile medya planı</h4><p class="small">Ekransız alanlar (yemek masası, yatak odası) ve ekransız saatler (yemek, yatmadan önceki 1 saat) belirleyin ve bunlara tüm aile uyun.</p></div><div class="side-box dark"><h4>Seminer</h4><p class="small">“Ekranı Azaltırken Kriz Yaşamamak” atölyesi.</p><a href="seminerler.html" class="btn btn-coral btn-sm">Takvim</a></div></aside>
+  </div>
+</section>

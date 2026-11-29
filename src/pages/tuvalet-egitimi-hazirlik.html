@@ -1,0 +1,20 @@
+<!--{"title": "Tuvalet Eğitimine Hazırlık Testi", "nav": "araclar", "h1": "Tuvalet Eğitimine Hazır mı?", "lead": "12 işaretle çocuğunuzun hazırlığını değerlendirin.", "crumb": "Tuvalet Eğitimi Testi", "parent": ["araclar.html", "Araçlar"], "js": ["araclar.js"], "desc": "Çocuğum tuvalet eğitimine hazır mı? 12 maddelik hazırlık testi ve sonuca göre öneriler."}-->
+<section class="section">
+  <div class="container article-layout">
+    <div>
+      <form class="tool" id="tuvaletForm">
+        <div class="form-grid"><div><label for="tDogum">Doğum tarihi</label><input type="date" id="tDogum"></div>
+          <div><label>veya çocuğunuzun yaşı</label><div class="form-grid" style="gap:10px"><input type="number" id="tYil" min="0" max="12" placeholder="Yıl"><input type="number" id="tAy" min="0" max="11" placeholder="Ay"></div></div>
+          <div class="full"><label>Çocuğunuzda gördüğünüz işaretleri seçin</label><div class="choices"><label class="choice"><input type="checkbox" name="isaret"> En az 2 saat boyunca bezi kuru kalabiliyor</label><label class="choice"><input type="checkbox" name="isaret"> Kaka saatleri az çok belli ve düzenli</label><label class="choice"><input type="checkbox" name="isaret"> Bezi kirlendiğinde rahatsız oluyor ya da bezi çıkarmak istiyor</label><label class="choice"><input type="checkbox" name="isaret"> Çiş/kaka yaptığını sözle veya hareketle belli ediyor</label><label class="choice"><input type="checkbox" name="isaret"> Tuvalete giden yetişkinleri merak ediyor ve taklit ediyor</label><label class="choice"><input type="checkbox" name="isaret"> Lazımlığa veya klozete kendi yürüyüp oturabiliyor</label><label class="choice"><input type="checkbox" name="isaret"> Pantolonunu yardımla da olsa indirip çekebiliyor</label><label class="choice"><input type="checkbox" name="isaret"> “Getir”, “otur” gibi iki adımlı basit yönergeleri takip ediyor</label><label class="choice"><input type="checkbox" name="isaret"> “Çiş”, “kaka” gibi kelimeleri biliyor ya da işaretle anlatıyor</label><label class="choice"><input type="checkbox" name="isaret"> Birkaç dakika boyunca oturup bir işle ilgilenebiliyor</label><label class="choice"><input type="checkbox" name="isaret"> “Kendim yapacağım” diyerek bağımsızlık istiyor</label><label class="choice"><input type="checkbox" name="isaret"> Şu anda büyük bir değişim (taşınma, yeni kardeş, okula başlama) yaşamıyor</label></div></div>
+          <div class="full"><button class="btn btn-coral" type="submit"><i class="fa-solid fa-check-double"></i> Sonucu gör</button></div>
+        </div>
+        <div class="tool-result" id="tuvaletSonuc" aria-live="polite"></div>
+      </form>
+      <div class="prose" style="margin-top:34px">
+        <p>Çocukların çoğu 18 ay ile 3 yaş arasında tuvalet eğitimine hazır hâle gelir; yaş tek başına belirleyici değildir. Hazırlık işaretleri bedensel, bilişsel ve duygusal hazırlığı birlikte gösterir.</p>
+        <p>Nasıl başlanacağı için: <a href="yazi-tuvalet-egitimi.html">Tuvalet eğitimi: doğru zaman, doğru yaklaşım</a></p>
+      </div>
+    </div>
+    <aside class="sidebar"><div class="side-box"><h4>Unutmayın</h4><ul class="small"><li>Ceza ve utandırma yok</li><li>Kazalar sürecin parçası</li><li>Gece kuruluğu daha geç gelir</li></ul></div><div class="side-box dark"><h4>Takıldınız mı?</h4><p class="small">Direnç, kabızlık korkusu ya da gerilemeleri birlikte ele alalım.</p><a href="randevu.html" class="btn btn-coral btn-sm">Tanışma görüşmesi</a></div></aside>
+  </div>
+</section>

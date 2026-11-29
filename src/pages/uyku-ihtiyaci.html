@@ -1,0 +1,26 @@
+<!--{"title": "Uyku İhtiyacı Hesaplayıcı", "nav": "araclar", "h1": "Çocuklarda Uyku İhtiyacı Hesaplayıcı", "lead": "Yaşa göre önerilen uyku süresi ve size uygun yatma saati.", "crumb": "Uyku İhtiyacı", "parent": ["araclar.html", "Araçlar"], "js": ["araclar.js"], "desc": "Bebek ve çocuklar için yaşa göre önerilen uyku süresini hesaplayın; şu anki uykuyu karşılaştırın ve yatma saati önerisi alın."}-->
+<section class="section">
+  <div class="container article-layout">
+    <div>
+      <form class="tool" id="uykuForm">
+        <div class="form-grid">
+          <div><label for="uDogum">Doğum tarihi</label><input type="date" id="uDogum"></div>
+          <div><label>veya çocuğunuzun yaşı</label><div class="form-grid" style="gap:10px"><input type="number" id="uYil" min="0" max="12" placeholder="Yıl"><input type="number" id="uAy" min="0" max="11" placeholder="Ay"></div></div>
+          <div><label for="uYatis">Gece uykuya dalma saati <span class="muted small">(isteğe bağlı)</span></label><input type="time" id="uYatis"></div>
+          <div><label for="uUyanis">Sabah uyanma saati <span class="muted small">(isteğe bağlı)</span></label><input type="time" id="uUyanis"></div>
+          <div class="full"><label for="uSekerleme">Gündüz şekerlemelerinin toplamı (saat)</label><input type="number" id="uSekerleme" min="0" max="8" step="0.25" placeholder="Örn. 1.5"></div>
+          <div class="full"><button class="btn btn-coral" type="submit"><i class="fa-solid fa-calculator"></i> Hesapla</button></div>
+        </div>
+        <div class="tool-result" id="uykuSonuc" aria-live="polite"></div>
+      </form>
+      <div class="prose" style="margin-top:34px">
+        <h2>Yaşa göre önerilen uyku süreleri</h2>
+        <table><tr><th>Yaş</th><th>24 saatte toplam uyku</th></tr>
+        <tr><td>0–3 ay</td><td>14–17 saat (NSF)</td></tr><tr><td>4–12 ay</td><td>12–16 saat</td></tr><tr><td>1–2 yaş</td><td>11–14 saat</td></tr><tr><td>3–5 yaş</td><td>10–13 saat</td></tr><tr><td>6–12 yaş</td><td>9–12 saat</td></tr></table>
+        <p class="small muted">Kaynak: Amerikan Uyku Tıbbı Akademisi (AASM) uzlaşı raporu, 2016 (Amerikan Pediatri Akademisi tarafından onaylanmıştır); 0–3 ay için ABD Ulusal Uyku Vakfı (NSF), 2015. Süreler gündüz uykularını da kapsar.</p>
+        <p>Daha iyi bir uyku için bkz. <a href="yazi-uyku-rutini.html">Sakin bir yatma rutini nasıl kurulur?</a></p>
+      </div>
+    </div>
+    <aside class="sidebar"><div class="side-box"><h4>Ne zaman doktora?</h4><p class="small">Horlama, uykuda nefes durması, gün içinde aşırı uykululuk veya gelişimde gerileme fark ederseniz çocuk doktorunuza danışın.</p></div><div class="side-box dark"><h4>Uyku sorunu mu yaşıyorsunuz?</h4><p class="small">Size özel bir uyku planını birlikte çıkaralım.</p><a href="randevu.html" class="btn btn-coral btn-sm">Tanışma görüşmesi</a></div></aside>
+  </div>
+</section>

@@ -1,0 +1,57 @@
+<!--{"title": "Randevu ve İletişim", "nav": "", "h1": "Ücretsiz Tanışma Görüşmesi", "lead": "Formu doldurun; bilgileriniz WhatsApp mesajı olarak hazırlanır, siz gönderirsiniz.", "crumb": "Randevu", "desc": "Psikolojik Danışman Mehtap Kızılyar ile 15 dakikalık ücretsiz online tanışma görüşmesi için randevu alın."}-->
+<section class="section">
+  <div class="container article-layout">
+    <div class="tool">
+      <form id="tanismaForm" novalidate>
+        <div class="form-grid">
+          <div><label for="ad">Adınız soyadınız</label><input type="text" id="ad" name="ad" required autocomplete="name"></div>
+          <div><label for="yas">Çocuğunuzun yaşı</label><input type="text" id="yas" name="yas" placeholder="Örn. 3 yaş 4 ay" required></div>
+          <div class="full">
+            <label>Hangi konuda destek istiyorsunuz?</label>
+            <div class="choices">
+              <label class="choice"><input type="checkbox" name="konu" value="Okula uyum"> Okula / kreşe uyum</label>
+              <label class="choice"><input type="checkbox" name="konu" value="Öfke nöbetleri"> Öfke nöbetleri</label>
+              <label class="choice"><input type="checkbox" name="konu" value="Uyku"> Uyku</label>
+              <label class="choice"><input type="checkbox" name="konu" value="Kardeş"> Kardeş kıskançlığı</label>
+              <label class="choice"><input type="checkbox" name="konu" value="Tuvalet eğitimi"> Tuvalet eğitimi</label>
+              <label class="choice"><input type="checkbox" name="konu" value="Ekran"> Ekran kullanımı</label>
+              <label class="choice"><input type="checkbox" name="konu" value="Aile içi değişim"> Aile içi değişim</label>
+              <label class="choice"><input type="checkbox" name="konu" value="Diğer"> Diğer</label>
+            </div>
+          </div>
+          <div class="full"><label for="not">Durumu bir iki cümleyle anlatır mısınız? <span class="muted small">(isteğe bağlı)</span></label><textarea id="not" name="not" maxlength="500"></textarea></div>
+          <div class="full">
+            <label>Size uygun zamanlar</label>
+            <div class="choices">
+              <label class="choice"><input type="checkbox" name="zaman" value="Hafta içi sabah"> Hafta içi sabah</label>
+              <label class="choice"><input type="checkbox" name="zaman" value="Hafta içi öğleden sonra"> Hafta içi öğleden sonra</label>
+              <label class="choice"><input type="checkbox" name="zaman" value="Hafta içi akşam"> Hafta içi akşam</label>
+              <label class="choice"><input type="checkbox" name="zaman" value="Hafta sonu"> Hafta sonu</label>
+            </div>
+          </div>
+          <div class="full"><label for="kaynak">Beni nereden duydunuz?</label>
+            <select id="kaynak" name="kaynak"><option>Tanıdık tavsiyesi</option><option>Instagram</option><option>Seminer</option><option>Okul</option><option>Google</option><option>Diğer</option></select></div>
+          <div class="full"><label class="choice"><input type="checkbox" name="kvkk" required> <span><a href="kvkk.html" target="_blank">KVKK Aydınlatma Metni</a>'ni okudum. Bilgilerimin benimle iletişim kurmak amacıyla kullanılmasını kabul ediyorum.</span></label></div>
+          <div class="full"><button type="submit" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp ile gönder</button></div>
+        </div>
+      </form>
+      <p class="muted small" style="margin-top:16px"><i class="fa-solid fa-lock"></i> Bu form bilgilerinizi hiçbir sunucuya kaydetmez; yalnızca WhatsApp'ta size hazır bir mesaj açar. Hassas ayrıntıları görüşmede konuşmayı tercih edebilirsiniz.</p>
+    </div>
+    <aside class="sidebar">
+      <div class="side-box dark">
+        <h4>Doğrudan iletişim</h4>
+        <ul>
+          <li><a style="color:#fff" href="tel:{{phone_link}}"><i class="fa-solid fa-phone"></i> {{phone}}</a></li>
+          <li><a style="color:#fff" href="mailto:{{email}}"><i class="fa-solid fa-envelope"></i> {{email}}</a></li>
+          <li><a style="color:#fff" href="{{instagram}}" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+        </ul>
+      </div>
+      <div class="side-box">
+        <h4>Görüşme saatleri</h4>
+        <p class="small">{{hours}}</p>
+        <p class="small muted">Seans sırasında telefona bakamıyorum; mesajlarınıza en geç 24 saat içinde dönüş yapıyorum.</p>
+      </div>
+      <div class="note warn small"><i class="fa-solid fa-triangle-exclamation"></i> Acil durumlarda lütfen 112'yi arayın.</div>
+    </aside>
+  </div>
+</section>

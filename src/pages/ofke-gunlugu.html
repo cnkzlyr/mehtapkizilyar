@@ -1,0 +1,23 @@
+<!--{"title": "Öfke Nöbeti Günlüğü", "nav": "araclar", "h1": "Öfke Nöbeti Günlüğü", "lead": "Nöbetleri kaydedin, örüntüleri görün. Kayıtlar yalnızca bu cihazda saklanır.", "crumb": "Öfke Nöbeti Günlüğü", "parent": ["araclar.html", "Araçlar"], "js": ["araclar.js"], "desc": "Çocuklarda öfke nöbetlerini kaydedin: tetikleyici, süre, şiddet ve işe yarayan yöntem. En sık tetikleyiciyi ve saatleri görün."}-->
+<section class="section">
+  <div class="container">
+    <form class="tool no-print" id="gunlukForm">
+      <div class="form-grid">
+        <div><label for="gTarih">Tarih</label><input type="date" id="gTarih" required></div>
+        <div><label for="gSaat">Saat</label><input type="time" id="gSaat" required></div>
+        <div><label for="gTetik">Ne tetikledi?</label><select id="gTetik"><option>Hayır duymak / sınır</option><option>Ekranı kapatmak</option><option>Yorgunluk / uyku</option><option>Açlık</option><option>Geçiş (çıkış, banyo, yatma)</option><option>Kardeş / arkadaş</option><option>Bir şeyi yapamamak</option><option>Belirsiz</option></select></div>
+        <div><label for="gSure">Kaç dakika sürdü?</label><input type="number" id="gSure" min="0" max="180" placeholder="10"></div>
+        <div><label for="gSiddet">Şiddet (1 hafif – 5 çok yoğun)</label><select id="gSiddet"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></div>
+        <div><label for="gIse">Ne işe yaradı?</label><select id="gIse"><option>Yanında sakin beklemek</option><option>Sarılmak</option><option>Duyguyu adlandırmak</option><option>Ortamı değiştirmek</option><option>Seçenek sunmak</option><option>Nefes / sakinleşme oyunu</option><option>Hiçbir şey</option></select></div>
+        <div class="full"><label for="gNot">Not <span class="muted small">(isteğe bağlı)</span></label><input type="text" id="gNot" maxlength="200" placeholder="Örn. markette, şeker istedi"></div>
+        <div class="full"><button class="btn btn-coral" type="submit"><i class="fa-solid fa-plus"></i> Kaydet</button></div>
+      </div>
+    </form>
+    <div class="tool" style="margin-top:24px">
+      <h3>Özet</h3><div id="gunlukOzet"></div>
+      <div style="overflow-x:auto"><table class="log-table"><thead><tr><th>Zaman</th><th>Tetikleyici</th><th>Süre</th><th>Şiddet</th><th>İşe yarayan</th><th></th></tr></thead><tbody id="gunlukTablo"></tbody></table></div>
+      <div class="cta-actions no-print" style="margin-top:16px"><button type="button" class="btn btn-outline btn-sm" id="gunlukCsv"><i class="fa-solid fa-file-csv"></i> CSV indir</button><button type="button" class="btn btn-outline btn-sm" id="gunlukYazdir"><i class="fa-solid fa-print"></i> Yazdır</button><button type="button" class="btn btn-sm" id="gunlukSil" style="background:var(--sand)"><i class="fa-solid fa-trash"></i> Tümünü sil</button></div>
+    </div>
+    <p class="note" style="margin-top:24px"><i class="fa-solid fa-lightbulb"></i> 1–2 hafta kayıt tutup görüşmeye getirmek, neyin işe yaradığını görmemizi çok hızlandırır. Yöntemler için: <a href="yazi-ofke-nobetleri.html">Öfke nöbeti anında ne yapmalı?</a></p>
+  </div>
+</section>
