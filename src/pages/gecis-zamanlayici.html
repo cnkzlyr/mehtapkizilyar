@@ -1,0 +1,45 @@
+<!--{"title": "Geçiş Zamanlayıcısı", "nav": "araclar", "icon": "fa-hourglass-half", "h1": "Görsel Geçiş Zamanlayıcısı", "lead": "“5 dakika sonra ekran kapanıyor.” Çocukların zamanı görmesini sağlayan, renkli ve sesli uyarılı zamanlayıcı.", "crumb": "Geçiş Zamanlayıcısı", "parent": ["araclar.html", "Araçlar"], "js": ["araclar-plus.js"], "desc": "Çocuklar için görsel zamanlayıcı: ekran kapatma, parktan çıkış, oyuncak toplama ve yatma öncesi geçişlerde krizleri azaltır. Tam ekran, sesli uyarı."}-->
+<section class="section">
+  <div class="container">
+    <div class="tool">
+      <div class="timer-wrap">
+        <div class="timer-ring" id="zRing">
+          <svg viewBox="0 0 200 200" aria-hidden="true"><circle class="bg" cx="100" cy="100" r="88"/><circle class="fg" id="zFg" cx="100" cy="100" r="88"/></svg>
+          <div class="timer-center"><strong id="zKalan">5:00</strong><span id="zEtiket">Ekran kapanıyor</span></div>
+        </div>
+        <div>
+          <label>Ne için?</label>
+          <div class="timer-presets" id="zEtiketler">
+            <button type="button" class="active" data-l="Ekran kapanıyor" data-m="5">📺 Ekran kapanıyor</button>
+            <button type="button" data-l="Parktan çıkıyoruz" data-m="5">🛝 Parktan çıkış</button>
+            <button type="button" data-l="Oyuncak toplama" data-m="3">🧸 Oyuncak toplama</button>
+            <button type="button" data-l="Banyo zamanı" data-m="2">🛁 Banyoya geçiş</button>
+            <button type="button" data-l="Yatma zamanı" data-m="10">🌙 Yatmaya hazırlık</button>
+            <button type="button" data-l="Sıra bekleme" data-m="2">🤝 Sıra bekleme</button>
+            <button type="button" data-l="Sakinleşme" data-m="3">🎈 Sakinleşme</button>
+          </div>
+          <label>Süre</label>
+          <div class="timer-presets" id="zSureler">
+            <button type="button" data-m="1">1 dk</button><button type="button" data-m="2">2 dk</button><button type="button" data-m="3">3 dk</button><button type="button" class="active" data-m="5">5 dk</button><button type="button" data-m="10">10 dk</button><button type="button" data-m="15">15 dk</button>
+          </div>
+          <div class="cta-actions">
+            <button type="button" class="btn btn-coral" id="zBasla"><i class="fa-solid fa-play"></i> Başlat</button>
+            <button type="button" class="btn btn-outline" id="zSifirla"><i class="fa-solid fa-rotate-left"></i> Sıfırla</button>
+            <button type="button" class="btn btn-teal" id="zTam"><i class="fa-solid fa-expand"></i> Tam ekran</button>
+          </div>
+          <div class="choices" style="margin-top:14px">
+            <label class="choice"><input type="checkbox" id="zSes" checked> Bitince yumuşak zil sesi</label>
+            <label class="choice"><input type="checkbox" id="zUyari" checked> 1 dakika kala uyarı</label>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-head" style="margin:56px auto 26px"><span class="kicker">Nasıl kullanılır?</span><h2>Zamanlayıcıyla krizsiz geçiş</h2></div>
+    <div class="steps">
+      <div class="step"><h3>Önceden haber verin</h3><p>“Zamanlayıcı bitince tableti kapatıyoruz.” Göz hizasında, dokunarak söyleyin.</p></div>
+      <div class="step"><h3>Çocuk başlatsın</h3><p>Başlat düğmesine çocuğunuzun basması, kontrol duygusunu ve iş birliğini artırır.</p></div>
+      <div class="step"><h3>Sonrasını söyleyin</h3><p>“Bitince birlikte banyo köpüğü yapacağız.” Geçişin öbür tarafında keyifli bir şey olsun.</p></div>
+      <div class="step"><h3>Tutarlı olun</h3><p>Zil çaldığında pazarlık yapmayın; duyguya eşlik edip sınırı nazikçe koruyun.</p></div>
+    </div>
+  </div>
+</section>

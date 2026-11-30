@@ -1,0 +1,41 @@
+<!--{"title": "Rutin Kartı Oluşturucu", "nav": "araclar", "icon": "fa-list-check", "h1": "Resimli Rutin Kartı Oluşturucu", "lead": "Sabah, akşam veya yemek rutinini resimli bir karta dökün; yazdırın ya da ekranda adım adım işaretleyin.", "crumb": "Rutin Kartı", "parent": ["araclar.html", "Araçlar"], "js": ["araclar-plus.js"], "desc": "Çocuklar için resimli sabah ve akşam rutini kartı oluşturun, yazdırın. 2–6 yaş için görsel rutin çizelgesi; adımları ekleyin, sıralayın, işaretleyin."}-->
+<section class="section">
+  <div class="container">
+    <div class="tool no-print">
+      <div class="toolbar" style="margin-top:0">
+        <div class="seg" id="rutinTur" role="tablist" aria-label="Rutin türü">
+          <button type="button" data-t="sabah" class="active">☀️ Sabah</button>
+          <button type="button" data-t="aksam">🌙 Akşam</button>
+          <button type="button" data-t="yemek">🍽️ Yemek</button>
+          <button type="button" data-t="okul">🎒 Okul dönüşü</button>
+        </div>
+      </div>
+      <div class="form-grid">
+        <div><label for="rutinAd">Çocuğunuzun adı <span class="muted small">(kartın başlığında görünür)</span></label><input type="text" id="rutinAd" maxlength="24" placeholder="Örn. Deniz"></div>
+        <div><label for="rutinOzel">Kendi adımınızı ekleyin</label><div style="display:flex;gap:8px"><input type="text" id="rutinOzel" maxlength="28" placeholder="Örn. Bitkileri sula"><button type="button" class="btn btn-teal btn-sm" id="rutinOzelEkle" aria-label="Adımı ekle"><i class="fa-solid fa-plus"></i></button></div></div>
+      </div>
+      <h3 style="margin-top:22px;font-family:var(--sans);font-size:1rem">Adım ekleyin <span class="muted small" style="font-weight:600">(tıklayın)</span></h3>
+      <div class="palette" id="rutinPalet"></div>
+    </div>
+
+    <div class="toolbar no-print">
+      <button type="button" class="btn btn-coral btn-sm" id="rutinYazdir"><i class="fa-solid fa-print"></i> Yazdır / PDF</button>
+      <button type="button" class="btn btn-outline btn-sm" id="rutinMod"><i class="fa-solid fa-hand-pointer"></i> Uygulama modu</button>
+      <button type="button" class="btn btn-sm" style="background:var(--sand);color:var(--ink)" id="rutinSifirla"><i class="fa-solid fa-rotate-left"></i> Varsayılana dön</button>
+      <span class="muted small" id="rutinBilgi"></span>
+    </div>
+
+    <div class="routine-sheet" id="rutinKart">
+      <h2 id="rutinBaslik">Sabah Rutinim</h2>
+      <p class="sub" id="rutinAlt">Sırayla yapıyorum, bitince işaretliyorum!</p>
+      <ol class="routine-steps" id="rutinAdimlar"></ol>
+    </div>
+
+    <div class="grid grid-3 no-print" style="margin-top:34px">
+      <div class="card"><div class="icon sage"><i class="fa-solid fa-lightbulb"></i></div><h3>Az ve net</h3><p>2–3 yaş için 4–5 adım, 4–6 yaş için 6–8 adım yeterli. Uzun listeler motivasyonu düşürür.</p></div>
+      <div class="card"><div class="icon"><i class="fa-solid fa-comments"></i></div><h3>Komut yerine soru</h3><p>“Diş fırçala!” yerine “Kartta sırada ne var?” diye sorun. Kartı otorite yapın, siz rehber olun.</p></div>
+      <div class="card"><div class="icon sage"><i class="fa-solid fa-hands-clapping"></i></div><h3>Birlikte hazırlayın</h3><p>Çocuğunuz sırayı seçsin, kartı süslesin. Kendi yaptığı kartı benimsemesi çok daha kolaydır.</p></div>
+    </div>
+    <p class="note" style="margin-top:24px"><i class="fa-solid fa-lock"></i> Kartınız yalnızca bu cihazda saklanır. Uyku rutini için ayrıca: <a href="yazi-uyku-rutini.html">Sakin bir yatma rutini nasıl kurulur?</a></p>
+  </div>
+</section>

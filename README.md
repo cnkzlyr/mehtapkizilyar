@@ -11,11 +11,23 @@
 | --- | --- |
 | Tanıtım | Ana sayfa, Hakkımda, Hizmetler ve Ücretler, Seminerler & Okullar, SSS |
 | Randevu | Tanışma formu (bilgileri sunucuya kaydetmez, WhatsApp mesajı hazırlar) |
-| Araçlar | Uyku ihtiyacı hesaplayıcı, ekran süresi rehberi, tuvalet eğitimine hazırlık testi, anaokuluna uyum kontrol listesi, 0–6 yaş gelişim rehberi, öfke nöbeti günlüğü (CSV dışa aktarım) |
-| Yazılar | Okula uyum, öfke nöbetleri, uyku rutini, kardeş kıskançlığı, tuvalet eğitimi, ekran süresi |
+| Araçlar | Uyku ihtiyacı hesaplayıcı, ekran süresi rehberi, tuvalet eğitimine hazırlık testi, anaokuluna uyum kontrol listesi, 0–6 yaş gelişim rehberi, öfke nöbeti günlüğü (CSV), resimli rutin kartı oluşturucu, yıldız çizelgesi, sakinleşme köşesi (nefes oyunu + duygu kartları), görsel geçiş zamanlayıcısı, ekransız oyun fikirleri |
+| Yazılar | Okula uyum, öfke nöbetleri, uyku rutini, kardeş kıskançlığı, tuvalet eğitimi, ekran süresi, sınır koymak, yemek seçme, duyguları tanıma (kategori filtresi ve arama ile) |
 | Hukuki | KVKK aydınlatma metni, online danışmanlık sözleşmesi (taslak) |
 
 Araçlar yalnızca tarayıcıda çalışır; günlük ve kontrol listesi kayıtları kullanıcının kendi cihazında (localStorage) tutulur. Site çerez veya analiz aracı kullanmaz.
+
+## Site geneli özellikler
+
+- **Site içi arama** (üstteki büyüteç, `Ctrl+K` veya `/`): yazılar, araçlar ve SSS soruları; Türkçe karakterlerden bağımsız.
+- **Karanlık mod**: cihaz ayarına uyar, tercih hatırlanır.
+- **Yazılarda**: okuma ilerleme çubuğu, otomatik "Bu yazıda" içindekiler, yazı boyutu (A−/A+), paylaşma, önceki/sonraki yazı.
+- **Ana sayfa**: günün ipucu, "size uygun yol" bulucu, mit/gerçek kartları.
+- **Randevu**: WhatsApp veya e-posta ile gönderme, taslağın cihazda tutulması.
+- **PWA**: siteyi telefonun ana ekranına ekleyebilir, araçları internetsiz kullanabilirsiniz (`sw.js`, `manifest.webmanifest`).
+- **SEO**: yazılarda `Article`, SSS'de `FAQPage` yapılandırılmış verisi.
+
+`assets/js/search-index.js`, `sw.js` ve `manifest.webmanifest` dosyaları `build.py` tarafından üretilir. Yazı sırası (önceki/sonraki) `build.py` içindeki `ARTICLES` listesindedir; yeni yazı eklerken oraya da ekleyin.
 
 ## Düzenleme
 

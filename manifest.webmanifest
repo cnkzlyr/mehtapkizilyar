@@ -1,0 +1,41 @@
+{
+  "name": "Mehtap Kızılyar – Ebeveyn & Çocuk Danışmanlığı",
+  "short_name": "Mehtap K.",
+  "lang": "tr",
+  "description": "0–6 yaş ebeveynleri için ücretsiz araçlar ve yazılar.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf7f1",
+  "theme_color": "#2c6e68",
+  "icons": [
+    {
+      "src": "assets/img/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Uyku İhtiyacı Hesaplayıcı",
+      "url": "uyku-ihtiyaci.html"
+    },
+    {
+      "name": "Ekran Süresi Rehberi",
+      "url": "ekran-suresi.html"
+    },
+    {
+      "name": "Tuvalet Eğitimine Hazırlık Testi",
+      "url": "tuvalet-egitimi-hazirlik.html"
+    },
+    {
+      "name": "Anaokuluna Uyum Kontrol Listesi",
+      "url": "okula-uyum-listesi.html"
+    },
+    {
+      "name": "0–6 Yaş Gelişim Rehberi",
+      "url": "gelisim-rehberi.html"
+    }
+  ]
+}

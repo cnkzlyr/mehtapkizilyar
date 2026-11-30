@@ -1,0 +1,18 @@
+<!--{"title": "Ekransız Oyun Fikirleri", "nav": "araclar", "icon": "fa-puzzle-piece", "h1": "Ekransız Oyun Fikirleri", "lead": "Yaşa, mekâna ve enerjiye göre filtreleyin; “Bana bir oyun öner” deyin. Malzeme çoğunlukla evde var.", "crumb": "Oyun Fikirleri", "parent": ["araclar.html", "Araçlar"], "js": ["araclar-plus.js"], "desc": "1–6 yaş için ekransız oyun fikirleri: evde ve dışarıda, sakin ve hareketli oyunlar. Yaşa göre filtreleyin, rastgele oyun önerisi alın, favorilerinizi kaydedin."}-->
+<section class="section">
+  <div class="container">
+    <div class="tool" style="margin-bottom:26px">
+      <div class="filter-grid">
+        <div><label for="oYas">Yaş</label><select id="oYas"><option value="">Tümü</option><option value="1">1–2 yaş</option><option value="3">3–4 yaş</option><option value="5">5–6 yaş</option></select></div>
+        <div><label for="oYer">Nerede?</label><select id="oYer"><option value="">Fark etmez</option><option value="ev">Evde</option><option value="dis">Dışarıda</option></select></div>
+        <div><label for="oEnerji">Enerji</label><select id="oEnerji"><option value="">Fark etmez</option><option value="sakin">Sakin</option><option value="hareketli">Hareketli</option></select></div>
+        <div><label class="choice" style="margin-bottom:0"><input type="checkbox" id="oFav"> Sadece favorilerim</label></div>
+      </div>
+      <div class="toolbar" style="margin-bottom:0"><button type="button" class="btn btn-coral" id="oOner"><i class="fa-solid fa-dice"></i> Bana bir oyun öner</button><span class="muted small" id="oSay"></span></div>
+    </div>
+    <div class="game-pick" id="oSecim" aria-live="polite"></div>
+    <div class="grid grid-3" id="oListe"></div>
+    <p class="empty-state is-hidden" id="oBos">Bu filtrelere uyan oyun yok. Filtreleri biraz gevşetin.</p>
+    <p class="note" style="margin-top:28px"><i class="fa-solid fa-shield-heart"></i> Küçük parçalar, su ve ip içeren oyunlarda her zaman yanında olun. Ekranı azaltma planı için: <a href="ekran-suresi.html">Ekran Süresi Rehberi</a></p>
+  </div>
+</section>
