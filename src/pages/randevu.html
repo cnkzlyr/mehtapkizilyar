@@ -19,7 +19,7 @@
               <label class="choice"><input type="checkbox" name="konu" value="Diğer"> Diğer</label>
             </div>
           </div>
-          <div class="full"><label for="not">Durumu bir iki cümleyle anlatır mısınız? <span class="muted small">(isteğe bağlı)</span></label><textarea id="not" name="not" maxlength="500"></textarea></div>
+          <div class="full"><label for="not">Durumu bir iki cümleyle anlatır mısınız? <span class="muted small">(isteğe bağlı)</span></label><textarea id="not" name="not" maxlength="500"></textarea><p class="small muted" id="notSay" style="text-align:right;margin:4px 0 0">0 / 500</p></div>
           <div class="full">
             <label>Size uygun zamanlar</label>
             <div class="choices">
@@ -32,10 +32,10 @@
           <div class="full"><label for="kaynak">Beni nereden duydunuz?</label>
             <select id="kaynak" name="kaynak"><option>Tanıdık tavsiyesi</option><option>Instagram</option><option>Seminer</option><option>Okul</option><option>Google</option><option>Diğer</option></select></div>
           <div class="full"><label class="choice"><input type="checkbox" name="kvkk" required> <span><a href="kvkk.html" target="_blank">KVKK Aydınlatma Metni</a>'ni okudum. Bilgilerimin benimle iletişim kurmak amacıyla kullanılmasını kabul ediyorum.</span></label></div>
-          <div class="full"><button type="submit" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp ile gönder</button></div>
+          <div class="full cta-actions"><button type="submit" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp ile gönder</button><button type="button" class="btn btn-outline" id="mailGonder"><i class="fa-solid fa-envelope"></i> E-posta ile gönder</button></div>
         </div>
       </form>
-      <p class="muted small" style="margin-top:16px"><i class="fa-solid fa-lock"></i> Bu form bilgilerinizi hiçbir sunucuya kaydetmez; yalnızca WhatsApp'ta size hazır bir mesaj açar. Hassas ayrıntıları görüşmede konuşmayı tercih edebilirsiniz.</p>
+      <p class="muted small" style="margin-top:16px"><i class="fa-solid fa-lock"></i> Bu form bilgilerinizi hiçbir sunucuya kaydetmez; yalnızca WhatsApp'ta veya e-posta uygulamanızda size hazır bir mesaj açar. Yazdıklarınız, siz gönderene kadar bu cihazda taslak olarak tutulur. Hassas ayrıntıları görüşmede konuşmayı tercih edebilirsiniz.</p>
     </div>
     <aside class="sidebar">
       <div class="side-box dark">
@@ -51,6 +51,7 @@
         <p class="small">{{hours}}</p>
         <p class="small muted">Seans sırasında telefona bakamıyorum; mesajlarınıza en geç 24 saat içinde dönüş yapıyorum.</p>
       </div>
+      <div class="side-box"><h4>Görüşmeden önce</h4><ul class="small"><li><a href="ofke-gunlugu.html">Öfke nöbeti günlüğü</a> tutmak</li><li><a href="gelisim-rehberi.html">Gelişim rehberine</a> göz atmak</li><li>Sorularınızı not etmek</li></ul><p class="small muted" style="margin:10px 0 0">Bunlar zorunlu değil, ama ilk görüşmeyi verimli kılar.</p></div>
       <div class="note warn small"><i class="fa-solid fa-triangle-exclamation"></i> Acil durumlarda lütfen 112'yi arayın.</div>
     </aside>
   </div>

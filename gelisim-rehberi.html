@@ -14,7 +14,12 @@
 <meta property="og:description" content="0–6 yaş çocuk gelişimi: her yaşta sık görülen davranışlar, gelişimi destekleme yolları ve uzmana danışılması gereken durumlar.">
 <meta property="og:url" content="https://cnkzlyr.github.io/mehtapkizilyar/gelisim-rehberi.html">
 <meta property="og:locale" content="tr_TR">
-<meta name="theme-color" content="#2c6e68">
+<meta name="theme-color" content="#2c6e68" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121a19" media="(prefers-color-scheme: dark)">
+<meta name="twitter:card" content="summary">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/img/logo.svg">
+<script>(function(){try{var t=localStorage.getItem('mk_theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,10 +29,12 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Mehtap Kızılyar – Ebeveyn & Çocuk Danışmanlığı","description":"0–6 yaş çocuğu olan ebeveynlere online psikolojik danışmanlık","url":"https://cnkzlyr.github.io/mehtapkizilyar","telephone":"+905XXXXXXXXX","email":"iletisim@ornek.com","areaServed":"TR","address":{"@type":"PostalAddress","addressLocality":"Ankara","addressCountry":"TR"},"sameAs":["https://instagram.com/mehtapkizilyar.pd","https://www.linkedin.com/in/mehtapmedeni"]}
 </script>
-<script>window.SITE={"wa": "905XXXXXXXXX", "name": "Mehtap K\u0131z\u0131lyar"};</script>
+
+<script>window.SITE={"wa": "905XXXXXXXXX", "name": "Mehtap K\u0131z\u0131lyar", "email": "iletisim@ornek.com"};</script>
 </head>
 <body>
 <a class="skip-link" href="#main">İçeriğe geç</a>
+<div class="read-progress" id="readProgress" aria-hidden="true"></div>
 <div class="topbar">
   <div class="container topbar-inner">
     <span><i class="fa-solid fa-video"></i> Online görüşme · Ankara (online, tüm Türkiye)</span>
@@ -44,9 +51,13 @@
       <span class="brand-text"><strong>Mehtap Kızılyar</strong><small>Ebeveyn & Çocuk Danışmanlığı</small></span>
     </a>
     <nav class="main-nav" id="mainNav" aria-label="Ana menü">
-      <ul><li><a href="index.html">Ana Sayfa</a></li><li><a href="hakkimda.html">Hakkımda</a></li><li><a href="hizmetler.html">Hizmetler</a></li><li><a href="seminerler.html">Seminerler</a></li><li class="has-dropdown active"><button class="dropdown-toggle" aria-expanded="false">Araçlar <i class="fa-solid fa-chevron-down"></i></button><ul class="dropdown"><li><a href="araclar.html"><i class="fa-solid fa-toolbox"></i> Tüm Ebeveyn Araçları</a></li><li><a href="uyku-ihtiyaci.html"><i class="fa-solid fa-moon"></i> Uyku İhtiyacı Hesaplayıcı</a></li><li><a href="ekran-suresi.html"><i class="fa-solid fa-tablet-screen-button"></i> Ekran Süresi Rehberi</a></li><li><a href="tuvalet-egitimi-hazirlik.html"><i class="fa-solid fa-check-double"></i> Tuvalet Eğitimine Hazırlık Testi</a></li><li><a href="okula-uyum-listesi.html"><i class="fa-solid fa-school"></i> Anaokuluna Uyum Kontrol Listesi</a></li><li><a href="gelisim-rehberi.html"><i class="fa-solid fa-seedling"></i> 0–6 Yaş Gelişim Rehberi</a></li><li><a href="ofke-gunlugu.html"><i class="fa-solid fa-book"></i> Öfke Nöbeti Günlüğü</a></li></ul></li><li><a href="yazilar.html">Yazılar</a></li><li><a href="sss.html">SSS</a></li></ul>
+      <ul><li><a href="index.html">Ana Sayfa</a></li><li><a href="hakkimda.html">Hakkımda</a></li><li><a href="hizmetler.html">Hizmetler</a></li><li><a href="seminerler.html">Seminerler</a></li><li class="has-dropdown active"><button class="dropdown-toggle" aria-expanded="false">Araçlar <i class="fa-solid fa-chevron-down"></i></button><ul class="dropdown"><li><a href="araclar.html"><i class="fa-solid fa-toolbox"></i> Tüm Ebeveyn Araçları</a></li><li><a href="uyku-ihtiyaci.html"><i class="fa-solid fa-moon"></i> Uyku İhtiyacı Hesaplayıcı</a></li><li><a href="ekran-suresi.html"><i class="fa-solid fa-tablet-screen-button"></i> Ekran Süresi Rehberi</a></li><li><a href="tuvalet-egitimi-hazirlik.html"><i class="fa-solid fa-check-double"></i> Tuvalet Eğitimine Hazırlık Testi</a></li><li><a href="okula-uyum-listesi.html"><i class="fa-solid fa-school"></i> Anaokuluna Uyum Kontrol Listesi</a></li><li><a href="gelisim-rehberi.html"><i class="fa-solid fa-seedling"></i> 0–6 Yaş Gelişim Rehberi</a></li><li><a href="ofke-gunlugu.html"><i class="fa-solid fa-book"></i> Öfke Nöbeti Günlüğü</a></li><li><a href="rutin-karti.html"><i class="fa-solid fa-list-check"></i> Rutin Kartı Oluşturucu</a></li><li><a href="yildiz-cizelgesi.html"><i class="fa-solid fa-star"></i> Yıldız Çizelgesi</a></li><li><a href="sakinlesme-kosesi.html"><i class="fa-solid fa-wind"></i> Sakinleşme Köşesi</a></li><li><a href="gecis-zamanlayici.html"><i class="fa-solid fa-hourglass-half"></i> Geçiş Zamanlayıcısı</a></li><li><a href="oyun-onerileri.html"><i class="fa-solid fa-puzzle-piece"></i> Ekransız Oyun Fikirleri</a></li></ul></li><li><a href="yazilar.html">Yazılar</a></li><li><a href="sss.html">SSS</a></li></ul>
       <a href="randevu.html" class="btn btn-coral btn-sm"><i class="fa-regular fa-calendar-check"></i> Ücretsiz Tanışma</a>
     </nav>
+    <div class="header-tools">
+      <button type="button" class="icon-btn search-trigger" id="searchOpen" aria-label="Sitede ara"><i class="fa-solid fa-magnifying-glass"></i><span>Ara</span><kbd>Ctrl K</kbd></button>
+      <button type="button" class="icon-btn theme-toggle" id="themeToggle" aria-label="Karanlık / aydınlık mod"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+    </div>
     <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -59,22 +70,22 @@
     <div class="age-panel active" id="p0" role="tabpanel"><h2>0–12 ay</h2><div class="grid grid-3">
       <div class="card"><div class="icon sage"><i class="fa-solid fa-seedling"></i></div><h3>Bu dönemde sık görülür</h3><ul><li>Sesinize ve yüzünüze gülümseyerek karşılık verir</li><li>6. aydan itibaren tanıdığı ve tanımadığı yüzleri ayırt etmeye başlar</li><li>8–10 ay civarında yabancı kaygısı ve ayrılık kaygısı görülebilir</li><li>Agulama, ardından “ba-ba”, “ma-ma” gibi heceler</li><li>Cee-ee, el sallama gibi karşılıklı oyunlar</li></ul></div>
       <div class="card"><div class="icon"><i class="fa-solid fa-hand-holding-heart"></i></div><h3>Nasıl desteklersiniz?</h3><ul><li>Göz teması ve karşılıklı ses oyunları</li><li>Rutinleri her gün aynı sırayla yapmak</li><li>Ağladığında tutarlı biçimde yanıt vermek (bebek şımarmaz)</li></ul></div>
-      <div class="card"><div class="icon" style="background:#fdecea;color:var(--danger)"><i class="fa-solid fa-user-doctor"></i></div><h3>Uzmana danışın</h3><ul><li>4–6 aya kadar gülümsemiyor veya göz teması kurmuyorsa</li><li>9–12 ayda ismine dönmüyor, işaret etmiyor, el sallamıyorsa</li><li>Kazandığı bir beceriyi kaybediyorsa</li></ul></div></div></div><div class="age-panel" id="p1" role="tabpanel"><h2>1–2 yaş</h2><div class="grid grid-3">
+      <div class="card"><div class="icon" style="background:var(--danger-soft);color:var(--danger)"><i class="fa-solid fa-user-doctor"></i></div><h3>Uzmana danışın</h3><ul><li>4–6 aya kadar gülümsemiyor veya göz teması kurmuyorsa</li><li>9–12 ayda ismine dönmüyor, işaret etmiyor, el sallamıyorsa</li><li>Kazandığı bir beceriyi kaybediyorsa</li></ul></div></div></div><div class="age-panel" id="p1" role="tabpanel"><h2>1–2 yaş</h2><div class="grid grid-3">
       <div class="card"><div class="icon sage"><i class="fa-solid fa-seedling"></i></div><h3>Bu dönemde sık görülür</h3><ul><li>İlk anlamlı kelimeler; 2 yaşa doğru kelime dağarcığı hızla artar</li><li>“Hayır” ve “ben yapacağım” dönemi başlar</li><li>Taklit oyunları: telefonla konuşma, bebeği besleme</li><li>Başka çocukların yanında, ama genellikle onlarla değil oynar (paralel oyun)</li><li>Hayal kırıklığında kısa öfke patlamaları</li></ul></div>
       <div class="card"><div class="icon"><i class="fa-solid fa-hand-holding-heart"></i></div><h3>Nasıl desteklersiniz?</h3><ul><li>Yaptığı şeyi cümleye dökmek (“Kırmızı topu attın!”)</li><li>İki seçenek sunmak</li><li>Güvenli ortamda keşfetmesine izin vermek</li></ul></div>
-      <div class="card"><div class="icon" style="background:#fdecea;color:var(--danger)"><i class="fa-solid fa-user-doctor"></i></div><h3>Uzmana danışın</h3><ul><li>16 ayda hiç kelime yoksa</li><li>24 ayda iki kelimelik anlamlı sözcük grupları yoksa</li><li>İsteklerini işaret ederek de göstermiyorsa</li><li>Kazandığı bir beceriyi kaybediyorsa</li></ul></div></div></div><div class="age-panel" id="p2" role="tabpanel"><h2>2–3 yaş</h2><div class="grid grid-3">
+      <div class="card"><div class="icon" style="background:var(--danger-soft);color:var(--danger)"><i class="fa-solid fa-user-doctor"></i></div><h3>Uzmana danışın</h3><ul><li>16 ayda hiç kelime yoksa</li><li>24 ayda iki kelimelik anlamlı sözcük grupları yoksa</li><li>İsteklerini işaret ederek de göstermiyorsa</li><li>Kazandığı bir beceriyi kaybediyorsa</li></ul></div></div></div><div class="age-panel" id="p2" role="tabpanel"><h2>2–3 yaş</h2><div class="grid grid-3">
       <div class="card"><div class="icon sage"><i class="fa-solid fa-seedling"></i></div><h3>Bu dönemde sık görülür</h3><ul><li>Öfke nöbetleri en yoğun dönemine ulaşabilir</li><li>2–3 kelimelik cümleler, sürekli “bu ne?”</li><li>Basit hayali oyun ve sıra beklemeyi öğrenmeye başlama</li><li>Tuvalet eğitimine hazırlık işaretleri</li><li>Duygularını adlandırmaya başlar (mutlu, kızgın, üzgün)</li></ul></div>
       <div class="card"><div class="icon"><i class="fa-solid fa-hand-holding-heart"></i></div><h3>Nasıl desteklersiniz?</h3><ul><li>Duyguyu adlandırıp sınırı korumak</li><li>Geçişlerden önce haber vermek</li><li>Birlikte hayali oyun oynamak</li></ul></div>
-      <div class="card"><div class="icon" style="background:#fdecea;color:var(--danger)"><i class="fa-solid fa-user-doctor"></i></div><h3>Uzmana danışın</h3><ul><li>Kısa cümleler kuramıyorsa</li><li>Başka çocuklarla hiç ilgilenmiyorsa</li><li>Tekrarlayıcı davranışlar oyunun önüne geçiyorsa</li></ul></div></div></div><div class="age-panel" id="p3" role="tabpanel"><h2>3–4 yaş</h2><div class="grid grid-3">
+      <div class="card"><div class="icon" style="background:var(--danger-soft);color:var(--danger)"><i class="fa-solid fa-user-doctor"></i></div><h3>Uzmana danışın</h3><ul><li>Kısa cümleler kuramıyorsa</li><li>Başka çocuklarla hiç ilgilenmiyorsa</li><li>Tekrarlayıcı davranışlar oyunun önüne geçiyorsa</li></ul></div></div></div><div class="age-panel" id="p3" role="tabpanel"><h2>3–4 yaş</h2><div class="grid grid-3">
       <div class="card"><div class="icon sage"><i class="fa-solid fa-seedling"></i></div><h3>Bu dönemde sık görülür</h3><ul><li>Arkadaşlarla birlikte oynama, paylaşmayı öğrenme</li><li>Korkular (karanlık, canavar) görülebilir</li><li>Uzun cümleler, olay anlatma, bolca soru</li><li>Kurallı basit oyunlar</li><li>Kendini sakinleştirme becerileri gelişmeye başlar</li></ul></div>
       <div class="card"><div class="icon"><i class="fa-solid fa-hand-holding-heart"></i></div><h3>Nasıl desteklersiniz?</h3><ul><li>Sakinleşme köşesi oluşturmak</li><li>Korkuları ciddiye alıp küçümsememek</li><li>Hikâye anlatma ve rol oyunları</li></ul></div>
-      <div class="card"><div class="icon" style="background:#fdecea;color:var(--danger)"><i class="fa-solid fa-user-doctor"></i></div><h3>Uzmana danışın</h3><ul><li>Yabancılar konuşmasının büyük kısmını anlayamıyorsa</li><li>Basit oyunlara katılamıyorsa</li><li>Ayrılık kaygısı günlük hayatı ciddi biçimde kısıtlıyorsa</li></ul></div></div></div><div class="age-panel" id="p4" role="tabpanel"><h2>4–5 yaş</h2><div class="grid grid-3">
+      <div class="card"><div class="icon" style="background:var(--danger-soft);color:var(--danger)"><i class="fa-solid fa-user-doctor"></i></div><h3>Uzmana danışın</h3><ul><li>Yabancılar konuşmasının büyük kısmını anlayamıyorsa</li><li>Basit oyunlara katılamıyorsa</li><li>Ayrılık kaygısı günlük hayatı ciddi biçimde kısıtlıyorsa</li></ul></div></div></div><div class="age-panel" id="p4" role="tabpanel"><h2>4–5 yaş</h2><div class="grid grid-3">
       <div class="card"><div class="icon sage"><i class="fa-solid fa-seedling"></i></div><h3>Bu dönemde sık görülür</h3><ul><li>Kurallara uymaya ve adalet duygusuna önem verir</li><li>Hayal ile gerçeği ayırt etmeye başlar</li><li>Arkadaşlıklar ve “en iyi arkadaş” kavramı</li><li>Daha karmaşık duyguları ifade eder (kıskançlık, utanç)</li><li>Basit sorumlulukları üstlenebilir</li></ul></div>
       <div class="card"><div class="icon"><i class="fa-solid fa-hand-holding-heart"></i></div><h3>Nasıl desteklersiniz?</h3><ul><li>Evde küçük görevler vermek</li><li>Problem çözmeyi birlikte konuşmak</li><li>Duygu kartları ve duygu oyunları</li></ul></div>
-      <div class="card"><div class="icon" style="background:#fdecea;color:var(--danger)"><i class="fa-solid fa-user-doctor"></i></div><h3>Uzmana danışın</h3><ul><li>Saldırganlık veya içe kapanma belirgin şekilde arttıysa</li><li>Öğretmenden uyum konusunda tekrarlayan geri bildirim geliyorsa</li></ul></div></div></div><div class="age-panel" id="p5" role="tabpanel"><h2>5–6 yaş</h2><div class="grid grid-3">
+      <div class="card"><div class="icon" style="background:var(--danger-soft);color:var(--danger)"><i class="fa-solid fa-user-doctor"></i></div><h3>Uzmana danışın</h3><ul><li>Saldırganlık veya içe kapanma belirgin şekilde arttıysa</li><li>Öğretmenden uyum konusunda tekrarlayan geri bildirim geliyorsa</li></ul></div></div></div><div class="age-panel" id="p5" role="tabpanel"><h2>5–6 yaş</h2><div class="grid grid-3">
       <div class="card"><div class="icon sage"><i class="fa-solid fa-seedling"></i></div><h3>Bu dönemde sık görülür</h3><ul><li>İlkokula hazırlık: dikkat süresi uzar</li><li>Kurallı oyunlarda kazanma–kaybetmeyle baş etmeyi öğrenir</li><li>Başkalarının duygularını anlama (empati) belirginleşir</li><li>Kendi başına giyinme, temel öz bakım</li><li>Sayılar, harfler ve yazıya ilgi</li></ul></div>
       <div class="card"><div class="icon"><i class="fa-solid fa-hand-holding-heart"></i></div><h3>Nasıl desteklersiniz?</h3><ul><li>Kaybetmeyi oyunla çalışmak</li><li>Rutinlerde bağımsızlığı desteklemek</li><li>Okula dair beklentileri olumlu konuşmak</li></ul></div>
-      <div class="card"><div class="icon" style="background:#fdecea;color:var(--danger)"><i class="fa-solid fa-user-doctor"></i></div><h3>Uzmana danışın</h3><ul><li>Dikkat ve hareketlilik günlük işleri belirgin şekilde zorlaştırıyorsa</li><li>Harf/ses eşleştirmede belirgin güçlük varsa</li></ul></div></div></div>
+      <div class="card"><div class="icon" style="background:var(--danger-soft);color:var(--danger)"><i class="fa-solid fa-user-doctor"></i></div><h3>Uzmana danışın</h3><ul><li>Dikkat ve hareketlilik günlük işleri belirgin şekilde zorlaştırıyorsa</li><li>Harf/ses eşleştirmede belirgin güçlük varsa</li></ul></div></div></div>
     <p class="note" style="margin-top:28px"><i class="fa-solid fa-circle-info"></i> Her çocuk kendi hızında gelişir; bu liste bir sınav değildir. Gelişimle ilgili endişelerinizi çocuk doktorunuzla paylaşın; erken değerlendirme her zaman avantajdır.</p>
   </div>
 </section>
@@ -124,6 +135,11 @@
         <li><a href="okula-uyum-listesi.html">Okula Uyum Listesi</a></li>
         <li><a href="gelisim-rehberi.html">Gelişim Rehberi</a></li>
         <li><a href="ofke-gunlugu.html">Öfke Nöbeti Günlüğü</a></li>
+        <li><a href="rutin-karti.html">Rutin Kartı Oluşturucu</a></li>
+        <li><a href="yildiz-cizelgesi.html">Yıldız Çizelgesi</a></li>
+        <li><a href="sakinlesme-kosesi.html">Sakinleşme Köşesi</a></li>
+        <li><a href="gecis-zamanlayici.html">Geçiş Zamanlayıcısı</a></li>
+        <li><a href="oyun-onerileri.html">Ekransız Oyun Fikirleri</a></li>
       </ul>
     </div>
     <div class="footer-col">
@@ -148,6 +164,16 @@
 </footer>
 <a href="#" data-wa="Merhaba Mehtap Hanım, bilgi almak istiyorum." class="wa-float no-print" aria-label="WhatsApp ile yazın"><i class="fa-brands fa-whatsapp"></i></a>
 <button class="to-top" id="toTop" aria-label="Yukarı çık"><i class="fa-solid fa-arrow-up"></i></button>
+<div class="search-modal" id="searchModal" role="dialog" aria-modal="true" aria-label="Sitede ara">
+  <div class="search-panel">
+    <div class="search-input-wrap"><i class="fa-solid fa-magnifying-glass"></i><input type="search" id="searchInput" placeholder="Yazı, araç veya soru arayın… (ör. uyku, öfke, tuvalet)" autocomplete="off" aria-controls="searchResults"><button type="button" class="icon-btn" id="searchClose" aria-label="Kapat" style="width:34px;height:34px"><i class="fa-solid fa-xmark"></i></button></div>
+    <ul class="search-results" id="searchResults" role="listbox"></ul>
+    <div class="search-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> gez · <kbd>Enter</kbd> aç · <kbd>Esc</kbd> kapat</span><span>Arama tarayıcınızda yapılır</span></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="install-banner" id="installBanner"><i class="fa-solid fa-mobile-screen" style="color:var(--teal-fg);font-size:1.4rem"></i><span>Araçları telefonunuza ekleyin, internetsiz de kullanın.</span><button class="btn btn-teal btn-sm" id="installBtn">Ekle</button><button class="x" id="installClose" aria-label="Kapat">&times;</button></div>
+<script src="assets/js/search-index.js" defer></script>
 <script src="assets/js/site.js" defer></script>
 <script src="assets/js/araclar.js" defer></script>
 </body>

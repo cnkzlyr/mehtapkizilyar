@@ -1,0 +1,39 @@
+<!--{"title": "Sakinleşme Köşesi", "nav": "araclar", "icon": "fa-wind", "h1": "Sakinleşme Köşesi", "lead": "Çocuğunuzla birlikte yapabileceğiniz nefes egzersizi ve duygu kartları. Kriz anından önce, sakin anlarda çalışın.", "crumb": "Sakinleşme Köşesi", "parent": ["araclar.html", "Araçlar"], "js": ["araclar-plus.js"], "desc": "Çocuklar için animasyonlu nefes egzersizi (balon nefesi, kutu nefesi, mum üfleme) ve duygu kartları: duyguyu tanıma ve sakinleşme stratejileri."}-->
+<section class="section">
+  <div class="container">
+    <div class="grid grid-2" style="align-items:start">
+      <div class="tool">
+        <h2 style="font-size:1.5rem">🎈 Nefes oyunu</h2>
+        <div class="seg" id="nefesTur" style="margin-bottom:6px">
+          <button type="button" class="active" data-m="balon">Balon nefesi</button>
+          <button type="button" data-m="kutu">Kutu nefesi</button>
+          <button type="button" data-m="mum">Mum üfleme</button>
+        </div>
+        <p class="small muted" id="nefesAciklama"></p>
+        <div class="breath-stage">
+          <div class="breath-circle" id="nefesDaire" aria-live="polite">Hazır mısın?</div>
+          <div class="breath-count" id="nefesSayac">&nbsp;</div>
+          <div class="cta-actions">
+            <button type="button" class="btn btn-coral" id="nefesBasla"><i class="fa-solid fa-play"></i> Başla</button>
+            <label class="choice" style="padding:8px 12px"><input type="checkbox" id="nefesSes"> Hafif ses</label>
+          </div>
+          <p class="small muted" id="nefesTur2"></p>
+        </div>
+      </div>
+      <div class="tool">
+        <h2 style="font-size:1.5rem">💬 Duygu kartları</h2>
+        <p class="small muted">Çocuğunuza sorun: “Şu an hangisine benziyorsun?” Karta dokunun, birlikte ne yapabileceğinizi okuyun.</p>
+        <div class="emo-grid" id="duyguGrid"></div>
+        <div class="emo-detail tool-result" id="duyguDetay"></div>
+      </div>
+    </div>
+    <div class="section-head" style="margin:56px auto 26px"><span class="kicker">Evde</span><h2>Bir sakinleşme köşesi nasıl kurulur?</h2></div>
+    <div class="grid grid-4">
+      <div class="card"><div class="icon sage">🛋️</div><h3>Yumuşak bir yer</h3><p>Bir minder, battaniye ya da küçük bir çadır. Ceza köşesi değil, kendini iyi hissettiği bir yer.</p></div>
+      <div class="card"><div class="icon">🧸</div><h3>Duyusal nesneler</h3><p>Sıkma topu, oyun hamuru, kum saati, yumuşak bir oyuncak ve duygu kartları.</p></div>
+      <div class="card"><div class="icon sage">🖼️</div><h3>Görsel ipuçları</h3><p>Nefes adımlarını ve “Ne yapabilirim?” seçeneklerini resimli olarak duvara asın.</p></div>
+      <div class="card"><div class="icon">🤝</div><h3>Birlikte kullanın</h3><p>Özellikle 2–4 yaşta çocuk sakinleşmeyi sizinle birlikte öğrenir; köşeye yalnız göndermeyin.</p></div>
+    </div>
+    <p class="note" style="margin-top:28px"><i class="fa-solid fa-book-open"></i> İlgili yazılar: <a href="yazi-duygulari-tanima.html">Duyguları tanımayı öğretmek</a> · <a href="yazi-ofke-nobetleri.html">Öfke nöbeti anında ne yapmalı?</a></p>
+  </div>
+</section>

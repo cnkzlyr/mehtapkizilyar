@@ -23,7 +23,42 @@
   </div>
 </section>
 
+<div class="container tip-strip">
+  <div class="tip-card" id="dailyTip">
+    <div class="icon"><i class="fa-solid fa-lightbulb"></i></div>
+    <div>
+      <span class="kicker" style="margin-bottom:2px">Günün ipucu</span>
+      <h3 id="tipTitle">Seçenek sunun</h3>
+      <p id="tipText">Küçük seçimler güç savaşlarını azaltır.</p>
+      <div class="tip-actions"><a id="tipLink" class="more" href="yazilar.html">Devamı <i class="fa-solid fa-arrow-right"></i></a><button type="button" class="more" id="tipNext" style="background:none;border:0;cursor:pointer;font:inherit;font-weight:700;color:var(--muted)"><i class="fa-solid fa-shuffle"></i> Başka ipucu</button></div>
+    </div>
+  </div>
+</div>
+
 <section class="section">
+  <div class="container">
+    <div class="finder reveal" id="finder">
+      <div class="finder-step">
+        <span class="kicker">Size uygun yol</span>
+        <h3>Şu sıralar en çok neyle zorlanıyorsunuz?</h3>
+        <div class="chips" id="finderChips">
+          <button type="button" data-k="okul">🎒 Okula uyum</button>
+          <button type="button" data-k="ofke">⚡ Öfke nöbetleri</button>
+          <button type="button" data-k="uyku">🌙 Uyku</button>
+          <button type="button" data-k="kardes">👶 Kardeş kıskançlığı</button>
+          <button type="button" data-k="tuvalet">🚽 Tuvalet eğitimi</button>
+          <button type="button" data-k="ekran">📱 Ekran</button>
+          <button type="button" data-k="sinir">✋ Sınır koymak</button>
+          <button type="button" data-k="yemek">🥦 Yemek seçme</button>
+        </div>
+      </div>
+      <div class="finder-result" id="finderResult" aria-live="polite"></div>
+      <p class="is-hidden small muted" id="finderCta" style="margin:16px 0 0">Bunlar genel bir başlangıç. Çocuğunuza özel bir yol haritası için <a href="randevu.html"><strong>ücretsiz tanışma görüşmesi</strong></a> alabilirsiniz.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
   <div class="container">
     <div class="section-head reveal">
       <span class="kicker">Hangi konularda?</span>
@@ -77,6 +112,32 @@
   </div>
 </section>
 
+<section class="section section-dark">
+  <div class="container">
+    <div class="counter-row">
+      <div class="reveal"><strong data-count="11">11</strong><span>ücretsiz ebeveyn aracı</span></div>
+      <div class="reveal"><strong data-count="9">9</strong><span>uygulanabilir rehber yazı</span></div>
+      <div class="reveal"><strong>0–6</strong><span>yaşa odaklı uzmanlık</span></div>
+      <div class="reveal"><strong data-count="15" data-suffix=" dk">15 dk</strong><span>ücretsiz tanışma görüşmesi</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Mit mi, gerçek mi?</span>
+      <h2>Ebeveynlikte sık duyulan 3 yanılgı</h2>
+      <p>Karta dokunun, arkasını çevirin.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="myth reveal"><div class="face front"><span class="lbl">Mit</span><h3>“Ağlayınca hemen kucağa alırsan şımarır.”</h3></div><div class="face back"><span class="lbl">Gerçek</span><p>Bebeklik döneminde tutarlı biçimde yanıt vermek güvenli bağlanmayı destekler. Güvende hisseden çocuk, zamanla kendini sakinleştirmeyi daha kolay öğrenir.</p></div><span class="hint"><i class="fa-solid fa-rotate"></i> çevir</span></div>
+      <div class="myth reveal"><div class="face front"><span class="lbl">Mit</span><h3>“Öfke nöbeti, çocuğun sizi manipüle etmesidir.”</h3></div><div class="face back"><span class="lbl">Gerçek</span><p>1–4 yaşta beynin duygu düzenleyen bölümleri henüz olgunlaşmamıştır. Nöbet çoğu zaman bir “yapamama” halidir; sakin bir yetişkine ihtiyaç duyar. <a href="yazi-ofke-nobetleri.html">Ne yapmalı?</a></p></div><span class="hint"><i class="fa-solid fa-rotate"></i> çevir</span></div>
+      <div class="myth reveal"><div class="face front"><span class="lbl">Mit</span><h3>“Okulda ağlıyorsa, gizlice çıkmak en iyisi.”</h3></div><div class="face back"><span class="lbl">Gerçek</span><p>Habersiz ayrılmak güveni sarsar ve ertesi sabahki kaygıyı artırır. Kısa, net ve her gün aynı bir vedalaşma ritüeli çok daha etkilidir. <a href="yazi-anaokuluna-uyum.html">Okula uyum</a></p></div><span class="hint"><i class="fa-solid fa-rotate"></i> çevir</span></div>
+    </div>
+  </div>
+</section>
+
 <section class="section section-alt">
   <div class="container">
     <div class="section-head reveal">
@@ -88,8 +149,11 @@
       <a class="card reveal" href="uyku-ihtiyaci.html"><div class="icon sage"><i class="fa-solid fa-moon"></i></div><h3>Uyku İhtiyacı Hesaplayıcı</h3><p>Yaşa göre önerilen uyku süresi ve yatma saati önerisi.</p></a>
       <a class="card reveal" href="ekran-suresi.html"><div class="icon sage"><i class="fa-solid fa-tablet-screen-button"></i></div><h3>Ekran Süresi Rehberi</h3><p>Çocuğunuzun ekran süresini önerilerle karşılaştırın.</p></a>
       <a class="card reveal" href="ofke-gunlugu.html"><div class="icon sage"><i class="fa-solid fa-book"></i></div><h3>Öfke Nöbeti Günlüğü</h3><p>Nöbetleri kaydedin, tetikleyicileri ve örüntüleri görün.</p></a>
+      <a class="card reveal" href="rutin-karti.html"><div class="icon sage"><i class="fa-solid fa-list-check"></i></div><h3>Rutin Kartı Oluşturucu <span class="badge-new">YENİ</span></h3><p>Resimli sabah ve akşam rutini; yazdırın, buzdolabına asın.</p></a>
+      <a class="card reveal" href="gecis-zamanlayici.html"><div class="icon sage"><i class="fa-solid fa-hourglass-half"></i></div><h3>Geçiş Zamanlayıcısı <span class="badge-new">YENİ</span></h3><p>“5 dakika sonra ekran kapanıyor”: zamanı görünür kılın.</p></a>
+      <a class="card reveal" href="sakinlesme-kosesi.html"><div class="icon sage"><i class="fa-solid fa-wind"></i></div><h3>Sakinleşme Köşesi <span class="badge-new">YENİ</span></h3><p>Animasyonlu nefes oyunları ve duygu kartları.</p></a>
     </div>
-    <p class="center" style="margin-top:28px"><a class="btn btn-outline" href="araclar.html">Tüm araçlar</a></p>
+    <p class="center" style="margin-top:28px"><a class="btn btn-outline" href="araclar.html">Tüm 11 aracı gör</a></p>
   </div>
 </section>
 
